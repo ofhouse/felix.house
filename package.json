@@ -11,7 +11,7 @@
     "format:biome": "biome format --write src"
   },
   "dependencies": {
-    "next": "15.3.5",
+    "next": "15.3.8",
     "react": "^18.2.0",
     "react-dom": "^18.2.0"
   },
